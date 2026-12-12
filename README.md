@@ -37,7 +37,3 @@ jupyter lab
 ```
 
 Forecasts are sensitive to the data, time horizon, validation strategy, and model assumptions. Treat results as educational analysis, not as guaranteed predictions.
-
-## License
-
-Project code is available under the [MIT License](LICENSE). Third-party data and model artifacts may have separate terms.
