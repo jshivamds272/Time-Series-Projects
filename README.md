@@ -1,38 +1,43 @@
-# Time-Series-Projects
+# Time Series Modelling Projects
 
-![time series](https://user-images.githubusercontent.com/81983943/173233039-52a6caa3-6463-466b-ad05-b4be7e5051b7.png)
+[![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)](https://www.python.org/) [![Jupyter](https://img.shields.io/badge/Notebooks-Jupyter-orange?logo=jupyter&logoColor=white)](https://jupyter.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-Time Series is a specific domain of Data Science. There are so many applications of Data Science in which this is a very high rated application. Using Time Series we can 
-deal with those data which sequentially collected with respect to time. In this type of data has a oen specific property is that next observation depends on previous observation.
-this is beacuse this data is collected sequentially with respect to time and this is called Autocorrelation. So all the models in Time Series we apply those assuamtions are there
+A collection of Jupyter notebooks exploring time series analysis, statistical forecasting, deep learning, and survival analysis. Examples cover time-dependent patterns such as trend, seasonality, stationarity, and autocorrelation.
 
-----------1- No autocorrelation
+## Notebook guide
 
-----------2- No trend,seasonality
+<details open>
+<summary>Browse project notebooks</summary>
 
-----------3- Stationarity |------>1- mean should be constant
-                         
-                          |------>2- variance should be constant
-                         
-                          |------>3- covariance should not be fuction of k or should be particular value not variable
-                          
-There are some plots are there to visulaise Autocorrelation and Partial Autocorrelation
+| Notebook | Focus |
+| --- | --- |
+| [`Time Series basic.ipynb`](Time%20Series%20basic.ipynb) | Introductory time series analysis. |
+| [`TimeSeries Decomposition.ipynb`](TimeSeries%20Decomposition.ipynb) | Decomposition of observed series into components. |
+| [`Time Series - Stationary.ipynb`](Time%20Series%20-%20Stationary.ipynb) | Stationarity concepts and analysis. |
+| [`Time Series Smoothing.ipynb`](Time%20Series%20Smoothing.ipynb) | Smoothing methods. |
+| [`Time Series ARMA Model.ipynb`](Time%20Series%20ARMA%20Model.ipynb) | ARMA modelling. |
+| [`Time Series SARIMA.ipynb`](Time%20Series%20SARIMA.ipynb) | Seasonal ARIMA modelling. |
+| [`Deep Learning for time series modelling.ipynb`](Deep%20Learning%20for%20time%20series%20modelling.ipynb) | Deep-learning-based time series modelling. |
+| [`Survival Analysis on Customer Churn Dataset.ipynb`](Survival%20Analysis%20on%20Customer%20Churn%20Dataset.ipynb) | Survival analysis example. |
+| [`Time Series Survival Analysis.ipynb`](Time%20Series%20Survival%20Analysis.ipynb) | Survival analysis with time-related data. |
 
-1- ACF plot
+</details>
 
-2- PACF plot
+## Getting started
 
+1. Clone the repository and open it in JupyterLab or Jupyter Notebook.
+2. Choose a notebook and execute its cells in order.
+3. Install the Python dependencies imported by that notebook as needed. Data and methods vary between examples.
 
-We have some models by that we can do modelling in this data and do forecasting of time series data.
+```bash
+python -m venv .venv
+# Activate the environment, then install Jupyter and notebook-specific packages.
+python -m pip install jupyter
+jupyter lab
+```
 
-1-ARMA model(Auto Regressive Moving Average Model)
+Forecasts are sensitive to the data, time horizon, validation strategy, and model assumptions. Treat results as educational analysis, not as guaranteed predictions.
 
-2-ARIMA model(Auto Regressive Integrated Moving Average Model)
+## License
 
-3-SARIMA model(Seasonality Auto Regressive Integrated Moving Average Model)
-
-4-LSTM(Long Short Term Memory)
-
-5-RNN(Recurral Neaural Network)
-
-6-Bidirectional RNN
+Project code is available under the [MIT License](LICENSE). Third-party data and model artifacts may have separate terms.
